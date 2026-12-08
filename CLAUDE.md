@@ -506,7 +506,7 @@ if specialist_cls and child_handle:
 
 Set them inline or export before running:
 ```bash
-OLLAMA_HOST=http://192.168.1.5:11434 uv run python worker.py
+OLLAMA_HOST=http://your-ollama-host:11434 uv run python worker.py
 ```
 
 ---
